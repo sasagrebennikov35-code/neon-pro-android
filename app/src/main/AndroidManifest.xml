@@ -2,6 +2,7 @@
     <application
         android:allowBackup="true"
         android:label="Бизнес Империя Neon Pro"
+        android:icon="@mipmap/ic_launcher"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="false">
         <activity
